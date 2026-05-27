@@ -1,0 +1,11 @@
+[
+  {
+    "id": "4e331bea-8451-4cc2-b6d8-e620f89a4aa1",
+    "titulo": "Informe de Calculo",
+    "descripcion": "Martin",
+    "asignatura": "Calculo II",
+    "fecha_entrega": "2026-05-27",
+    "prioridad": "baja",
+    "estado": "en proceso"
+  }
+]
