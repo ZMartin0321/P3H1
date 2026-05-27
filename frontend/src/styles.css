@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom transitions */
+.task-card {
+  transition: box-shadow 0.2s ease, transform 0.15s ease;
+}
+.task-card:hover {
+  box-shadow: 0 4px 16px rgba(0,0,0,0.10);
+  transform: translateY(-1px);
+}
